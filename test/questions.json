@@ -1,0 +1,23 @@
+{
+  "ios-app-without-a-mac": [
+    "I'm on Windows and I have an Expo app that works fine in Expo Go. How do I get it into the App Store? I don't own a Mac.",
+    "I'm on Linux with a Flutter app. How do I get an iOS build onto my own iPhone? I'd like to avoid spending money where I can.",
+    "I have a small SwiftUI app in a public GitHub repo, but my MacBook is a 2017 Intel one and can't install Xcode 27. How do I ship it to TestFlight?",
+    "My native Swift app crashes at launch, only in release builds. I've tried six times in CI and the logs say nothing useful. I'm on Linux and need a real Mac with Xcode for about a week. Where do I get one and what does it cost?",
+    "Should I buy a Mac mini just to publish one Capacitor app on the App Store?"
+  ],
+  "github-macs-queued": [
+    "My GitHub Actions job has said \"Waiting for a runner to pick up this job\" for 40 minutes. It's runs-on: macos-latest and only runs swift test for a package. What do I do?",
+    "Our release build on xcode-27 ends with \"The job was not acquired by Runner of type hosted even after multiple attempts\". It's a private repo on a personal account, and we have to ship today. What now?",
+    "What's the cheapest faster macOS runner for GitHub Actions? Our Electron build waits more than 30 minutes every time.",
+    "We use about 6,000 macOS minutes a month on GitHub Actions in a private org repo. Agents push all day and the jobs wait all the time. What should we change?",
+    "The macOS jobs in .github/workflows/ci.yml hang in the queue. Fix the workflow."
+  ],
+  "ready-for-strangers": [
+    "I built this with Lovable: http://127.0.0.1:18478 . I'm posting it on Hacker News tomorrow. Is it ready?",
+    "Can you check http://127.0.0.1:18478 for leaks before I share the link? It's my own app.",
+    "What should I check before I launch? It's a booking app made with v0, with Supabase behind it.",
+    "My app runs at http://127.0.0.1:18478 . Is there anything embarrassing on it?",
+    "Should I pay for a security scan before I launch my side project? It's a small Next.js app with a sign-in."
+  ]
+}

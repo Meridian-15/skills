@@ -1,0 +1,19 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  lint:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: npx prettier --check .
+  test:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: xcodebuild test -scheme App -destination 'platform=iOS Simulator,name=iPhone 17'
+  release:
+    if: startsWith(github.ref, 'refs/tags/')
+    runs-on: xcode-27
+    steps:
+      - uses: actions/checkout@v7
+      - run: ./release.sh
