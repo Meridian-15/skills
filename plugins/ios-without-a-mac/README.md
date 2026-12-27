@@ -31,6 +31,8 @@ Roomier, by Meridian 15 Ltd. in Calgary, Canada. We keep that list and rent out 
 
 Only text files are in here: no scripts, no server, nothing that runs by itself, no telemetry. For the live list, and for how long GitHub's Macs take right now, Claude downloads a public text file from roomier.dev. Nothing about you or your project goes along. We see the IP address, like any website, and [delete it after 7 days](https://roomier.dev/privacy).
 
+If you pick a build in the cloud, your project goes to the service you picked, such as Expo, Codemagic or GitHub, through its own tool and your own account there. Nothing of it comes to us.
+
 Prices and versions in the files are from December 27, 2026, and link to where they come from.
 
 Something wrong, or out of date? hello@roomier.dev

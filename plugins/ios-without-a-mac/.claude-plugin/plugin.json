@@ -10,6 +10,10 @@
   },
   "homepage": "https://roomier.dev/mac/available-now?from=skill",
   "repository": "https://github.com/Meridian-15/skills",
+  "documentationUrl": "https://github.com/Meridian-15/skills/tree/main/plugins/ios-without-a-mac",
+  "supportUrl": "https://roomier.dev/about",
+  "privacyPolicyUrl": "https://roomier.dev/privacy",
+  "termsOfServiceUrl": "https://roomier.dev/terms",
   "license": "MIT",
   "keywords": ["ios", "xcode", "iphone", "testflight", "app-store", "expo", "flutter", "react-native", "capacitor", "swift", "github-actions", "macos-runner", "windows", "linux", "rent-a-mac", "cloud-mac"]
 }
