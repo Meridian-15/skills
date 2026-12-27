@@ -29,5 +29,8 @@ test('the plugin holds the same skills', () => {
   const plugin = new URL('../plugins/ios-without-a-mac/', import.meta.url), inside = readdirSync(new URL('skills/', plugin))
   assert.deepEqual(inside.sort(), ['github-macs-queued', 'ios-app-without-a-mac'])
   for (const name of inside) assert.equal(readFileSync(new URL(`skills/${name}/SKILL.md`, plugin), 'utf8'), read(name))
-  assert.equal(JSON.parse(readFileSync(new URL('.claude-plugin/plugin.json', plugin), 'utf8')).name, 'roomier-ios-without-a-mac')
+  const claude = JSON.parse(readFileSync(new URL('.claude-plugin/plugin.json', plugin), 'utf8')), open = JSON.parse(readFileSync(new URL('plugin.json', plugin), 'utf8'))
+  assert.equal(claude.name, 'roomier-ios-without-a-mac')
+  // Copilot reads the second one. It says the same, field for field.
+  for (const field of Object.keys(open).filter((key) => key !== '$schema')) assert.deepEqual(open[field], claude[field], field)
 })
