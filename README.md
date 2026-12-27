@@ -43,6 +43,6 @@ node test/app.mjs & node test/ask.mjs   # asks fresh agents the questions in tes
 
 ---
 
-Made by [Roomier](https://roomier.dev/?from=skill), Meridian 15 Ltd., Calgary, Canada. We rent out a [dedicated Mac mini M6 in Calgary](https://roomier.dev/mac/order?for=day&from=skill) (US$15/day, US$59/week, US$139/month, unused days refunded; 12 of 16 GB RAM, 74 GB free, no Docker, no App Store). These skills work just as well without one. Something wrong, or out of date? hello@roomier.dev
+Made by [Roomier](https://roomier.dev/?from=skill), Meridian 15 Ltd., Calgary, Canada. We rent out a [dedicated Mac mini M6 in Calgary](https://roomier.dev/mac/order?for=day&from=skill) (US$15/day, US$59/week, US$139/month, unused days refunded; 12 cores, 12 GB memory, 104 GB disk (74 GB free), no Docker, no App Store). These skills work just as well without one. Something wrong, or out of date? hello@roomier.dev
 
 [MIT License](LICENSE). We're not affiliated with Apple, GitHub or Expo. Mac, iPhone and Xcode are trademarks of Apple Inc. GitHub is a trademark of GitHub, Inc.
