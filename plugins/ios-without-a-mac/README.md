@@ -25,7 +25,7 @@ Then just ask, in your own words:
 
 ## Who made it
 
-Roomier keeps that list and rents out Macs too. The skills say so when it comes up.
+Roomier, by Meridian 15 Ltd. in Calgary, Canada. We keep that list and rent out Macs too. The skills say so when it comes up.
 
 ## What leaves your computer
 

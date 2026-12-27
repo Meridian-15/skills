@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "description": "Build, sign and publish an iPhone app from Windows or Linux, and get a macOS build out of GitHub's queue. The free way comes first. If it does take a Mac, see who has one to rent right now, with prices.",
   "author": {
-    "name": "Meridian 15 Ltd.",
+    "name": "Roomier",
     "email": "hello@roomier.dev",
     "url": "https://roomier.dev"
   },
