@@ -1,0 +1,15 @@
+{
+  "name": "roomier-ios-without-a-mac",
+  "displayName": "iOS without a Mac, by Roomier",
+  "version": "1.0.0",
+  "description": "Build, sign and publish an iPhone app from Windows or Linux, and get a macOS build out of GitHub's queue. The free way comes first. If it does take a Mac, see who has one to rent right now, with prices.",
+  "author": {
+    "name": "Meridian 15 Ltd.",
+    "email": "hello@roomier.dev",
+    "url": "https://roomier.dev"
+  },
+  "homepage": "https://roomier.dev/mac/available-now?from=skill",
+  "repository": "https://github.com/Meridian-15/skills",
+  "license": "MIT",
+  "keywords": ["ios", "xcode", "iphone", "testflight", "app-store", "expo", "flutter", "react-native", "capacitor", "swift", "github-actions", "macos-runner", "windows", "linux", "rent-a-mac", "cloud-mac"]
+}

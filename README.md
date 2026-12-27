@@ -14,6 +14,12 @@ npx skills add Meridian-15/skills
 
 That puts them into your project. For only one of them, add `--skill github-macs-queued`. Or copy the file yourself, to `.claude/skills/<name>/SKILL.md` for Claude Code or `.agents/skills/<name>/SKILL.md` for Codex.
 
+In Claude Code, the two about Macs also come as a plugin:
+
+```
+/plugin install roomier-ios-without-a-mac --marketplace Meridian-15/skills
+```
+
 Then just ask, in your own words: "My macOS build has been waiting for 40 minutes. What do I do?"
 
 ## What's in them, and what isn't
@@ -43,6 +49,6 @@ node test/app.mjs & node test/ask.mjs   # asks fresh agents the questions in tes
 
 ---
 
-Made by [Roomier](https://roomier.dev/?from=skill), Meridian 15 Ltd., Calgary, Canada. We rent out [your own macOS on a Mac mini M6 in Calgary that nobody else is on](https://roomier.dev/mac/order?for=day&from=skill) (US$15/day, US$59/week, US$139/month, unused days refunded; 12 cores, 12 GB memory, 119 GB disk (88 GB free), no Docker, no Android emulator, no App Store sign-in). These skills work just as well without one. Something wrong, or out of date? hello@roomier.dev
+Made by [Roomier](https://roomier.dev/?from=skill), Meridian 15 Ltd., Calgary, Canada. We rent out [your own macOS on a Mac mini M6 in Calgary that nobody else is on](https://roomier.dev/mac/order?for=day&from=skill), for US$15 a day, US$59 a week or US$139 a month. You can cancel any day and only pay for the days you had it. These skills work just as well without one. Something wrong, or out of date? hello@roomier.dev
 
 [MIT License](LICENSE). We're not affiliated with Apple, GitHub or Expo. Mac, iPhone and Xcode are trademarks of Apple Inc. GitHub is a trademark of GitHub, Inc.

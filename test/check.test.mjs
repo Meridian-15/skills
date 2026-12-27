@@ -23,3 +23,11 @@ for (const name of names) test(name, () => {
     assert.ok(text.indexOf('available-now') > text.length * 0.5, 'renting comes last')
   }
 })
+
+// The plugin for Claude's directory gets only its own folder, so it holds copies. They never drift.
+test('the plugin holds the same skills', () => {
+  const plugin = new URL('../plugins/ios-without-a-mac/', import.meta.url), inside = readdirSync(new URL('skills/', plugin))
+  assert.deepEqual(inside.sort(), ['github-macs-queued', 'ios-app-without-a-mac'])
+  for (const name of inside) assert.equal(readFileSync(new URL(`skills/${name}/SKILL.md`, plugin), 'utf8'), read(name))
+  assert.equal(JSON.parse(readFileSync(new URL('.claude-plugin/plugin.json', plugin), 'utf8')).name, 'roomier-ios-without-a-mac')
+})

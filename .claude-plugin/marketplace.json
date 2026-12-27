@@ -1,0 +1,12 @@
+{
+  "name": "roomier-skills",
+  "owner": { "name": "Meridian 15 Ltd.", "email": "hello@roomier.dev" },
+  "metadata": { "description": "Build and publish apps without a Mac" },
+  "plugins": [
+    {
+      "name": "roomier-ios-without-a-mac",
+      "source": "./plugins/ios-without-a-mac",
+      "description": "Build, sign and publish an iPhone app from Windows or Linux, and get a macOS build out of GitHub's queue."
+    }
+  ]
+}
